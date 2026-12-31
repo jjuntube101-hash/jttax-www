@@ -1,0 +1,427 @@
+
+
+.jt-report, .cw-workspace, .jt-legal {
+  --sheet-ink: #163e39;
+  --sheet-muted: #465e57;
+  --sheet-rule: #b9c9bf;
+  --sheet-paper: #fffefa;
+  --sheet-wash: #edf2ec;
+}
+.jt-report-shell:has(.jt-report-result__section, .jt-report-result__grade, .jt-credit-table) {
+  max-width: 1040px;
+}
+.jt-report .jt-report-shell__body:has(.jt-report-result__grade, .jt-report-result__section) {
+  padding-top: 0;
+  border-top: 0;
+}
+.jt-report .jt-report-result__grade {
+   
+  background: var(--sheet-paper) !important;
+  color: var(--sheet-ink) !important;
+  border: 0;
+  border-block: 3px solid var(--sheet-ink);
+  border-bottom-width: 1px;
+  border-radius: 0;
+  box-shadow: none;
+  padding: clamp(20px, 3.2vw, 44px);
+  margin-block: 18px 32px;
+  text-align: start;
+}
+.jt-report .jt-report-result__grade-label {
+  color: var(--sheet-ink); opacity: 1; font: 650 16px/1.5 var(--font-sans-kr);
+  letter-spacing: -.025em; text-transform: none;
+}
+.jt-report .jt-report-result__grade-val {
+  color: var(--sheet-ink);
+  margin: 8px 0 16px;
+  font: 720 clamp(34px,5.4vw,72px)/1.12 var(--font-sans-kr);
+  letter-spacing: -.055em;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.jt-report .jt-report-result__grade p { color: var(--sheet-muted); }
+.jt-report .jt-report-shell__privacy,
+.jt-report .jt-input-review > summary span,
+.jt-report .jt-report-calc th span {
+  color: #3c5750 !important;
+  opacity: 1 !important;
+}
+.jt-report .jt-report-result__section > p[style*="color: rgb(90, 90, 90)"],
+.jt-report .jt-report-result__section > p[style*="color: rgb(136, 136, 136)"],
+.jt-report .jt-report-result__section > div > span[style*="color: rgb(90, 90, 90)"] {
+  color: #3d514c !important;
+}
+.jt-page-report .jt-footer__bar span { color: #e4eee7; opacity: 1; }
+.jt-report .jt-report-result__grade:has(.jt-report-result__grade-val) > div[style] {
+  font-size: 15px !important; line-height: 1.65 !important; opacity: 1 !important;
+}
+.jt-report .jt-report-result__grade:has(.jt-report-result__grade-val) > div[style*="color: rgb(184, 134, 11)"] {
+  color: #614412 !important; background: #faf1da;
+  margin-top: 14px !important; padding: 12px 16px; border-inline-start: 3px solid #a3792c;
+}
+.jt-report .jt-report-result__grade:not(:has(.jt-report-result__grade-val)) > div > div[style*="background"] {
+  border: 1px solid var(--sheet-rule); color: var(--sheet-ink); background: var(--sheet-wash) !important;
+}
+.jt-report .jt-report-result__section {
+  min-width: 0; margin-bottom: clamp(24px,4vw,48px); overflow-wrap: anywhere;
+}
+.jt-report .jt-report-result__section > :is(h2,h3):first-child {
+  margin: 0 0 16px; padding: 14px 0 0;
+  border: 0; border-top: 2px solid var(--sheet-ink);
+  color: var(--sheet-ink); font: 680 clamp(21px,2.4vw,30px)/1.35 var(--font-sans-kr);
+  letter-spacing: -.04em; word-break: keep-all;
+}
+.jt-report .jt-report-result__section[style*="background"] > :is(h2,h3):first-child {
+  padding-top: 0; border: 0;
+}
+.jt-report .jt-report-calc {
+  width: 100%; margin-block: 8px 18px; border-collapse: collapse;
+  background: var(--sheet-paper); color: var(--sheet-ink); font-variant-numeric: tabular-nums;
+}
+.jt-report .jt-report-calc :is(th,td) {
+  padding: 12px clamp(8px,1.5vw,18px); border: 0; border-bottom: 1px solid var(--sheet-rule);
+  line-height: 1.5; word-break: normal; overflow-wrap: anywhere;
+}
+.jt-report .jt-report-calc tbody th { text-align: start; color: var(--sheet-muted); }
+.jt-report .jt-report-calc tbody td { text-align: end; color: var(--sheet-ink); }
+.jt-report .jt-report-calc thead th { background: var(--sheet-wash); }
+.jt-report .jt-report-shell__body > .jt-container:has(.jt-report-result__section) {
+  padding-inline: 0; max-width: 100%;
+}
+.jt-report .jt-report-result__section > table { max-width: 100%; }
+.jt-page-report .jt-estate-entry { margin-bottom: 0; }
+.jt-report:has(.jt-report-result__grade, .jt-report-result__section) .jt-estate-entry { max-width: 1040px; }
+.jt-estate-entry p { margin-block: 8px 0; color: var(--sheet-muted); }
+.jt-installment-table { margin-block: 16px; }
+.jt-installment-table table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.jt-installment-table caption { text-align: start; font-weight: 700; margin-bottom: 8px; }
+.jt-installment-table :is(th,td) { text-align: end; padding: 8px; border-bottom: 1px solid var(--sheet-rule); }
+.jt-installment-table :is(th,td):first-child { text-align: start; white-space: nowrap; }
+.jt-installment-table td strong { font-weight: 500; overflow-wrap: anywhere; }
+.jt-installment-table td span { display: none; }
+@media (max-width: 640px) {
+  .jt-installment-table table, .jt-installment-table tbody { display: block; }
+  .jt-installment-table caption { display: block; }
+  .jt-installment-table thead { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+  .jt-installment-table tbody tr { display: block; border-top: 1px solid var(--sheet-rule); padding-block: 6px; }
+  .jt-installment-table td, .jt-installment-table td:first-child { display: grid; grid-template-columns: 4em minmax(0,1fr); gap: 8px; padding: 4px 0; border: 0; text-align: end; }
+  .jt-installment-table td span { display: block; color: var(--sheet-muted); text-align: start; }
+  .jt-installment-table td:last-child strong { font-weight: 700; }
+}
+.jt-report .jt-report-result__section > div[style*="grid-template-columns"] > div {
+  min-width: 0; border-radius: 2px !important; font-variant-numeric: tabular-nums;
+  text-align: start !important; overflow-wrap: anywhere;
+}
+.jt-report-shell__body > div:not([class])[style*="border: 1.5px solid"]:has(~ .jt-report-result__section) {
+  border-radius: 2px !important; border-inline-start-width: 5px !important;
+  padding: clamp(16px,3vw,36px) !important; text-align: start !important;
+}
+.jt-report .jt-report-calc tr:has(th strong):last-child { background: var(--sheet-wash); }
+.jt-report .jt-report-result__section:has(table) { overflow-x: auto; }
+.jt-report .jt-report-result__section :is(th,td) { font-variant-numeric: tabular-nums; }
+.jt-report .jt-report-result__grid { align-items: start; }
+.jt-report .jt-report-result__foot { padding-block: 16px; color: var(--sheet-muted); }
+.jt-report :is(.jt-report-caution,.jt-confirm) { border-inline-start: 4px solid var(--sheet-ink); }
+.jt-report .jt-confirm { background: var(--sheet-paper); padding: clamp(20px,4vw,44px); }
+.jt-special-direct .jt-credit-table, .cw-workspace .cw-table { overflow-x: auto; max-width: 100%; }
+.jt-special-direct .jt-credit-table table, .cw-workspace .cw-table table {
+  width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums;
+}
+.jt-special-direct .jt-credit-table caption { padding-block: 12px; font-weight: 700; text-align: start; }
+.jt-special-direct .jt-credit-table th, .cw-workspace .cw-table th { background: var(--sheet-wash); }
+.cw-workspace .cw-card { border: 0; border-top: 2px solid var(--sheet-ink); border-radius: 0; background: var(--sheet-paper); }
+ 
+.jt-report .cw-workspace > :is([data-testid="equity-save"],[data-testid="equity-calculate"]),
+.jt-report .cw-workspace > label:has(> [data-testid="equity-reopen-revision"]) + button {
+  min-height: 44px; min-width: 44px; max-width: 100%; box-sizing: border-box;
+  padding: 10px 14px; margin: 6px 8px 6px 0; font: inherit;
+  white-space: normal; overflow-wrap: anywhere;
+}
+.jt-report .cw-workspace > label:has(> [data-testid="equity-reopen-revision"]) {
+  display: inline-flex; flex-direction: column; gap: 6px; vertical-align: top;
+  min-width: 0; max-width: 100%; margin: 6px 8px 6px 0;
+}
+.jt-report .cw-workspace > label > [data-testid="equity-reopen-revision"] {
+  min-height: 44px; width: min(100%, 10rem); box-sizing: border-box;
+  padding: 10px; font: inherit;
+}
+@media (max-width: 640px) {
+  .jt-report .cw-workspace > :is([data-testid="equity-save"],[data-testid="equity-calculate"]),
+  .jt-report .cw-workspace > label:has(> [data-testid="equity-reopen-revision"]),
+  .jt-report .cw-workspace > label:has(> [data-testid="equity-reopen-revision"]) + button {
+    display: flex; width: 100%; margin-inline: 0; align-items: center; justify-content: center;
+  }
+  .jt-report .cw-workspace > label > [data-testid="equity-reopen-revision"] { width: 100%; }
+}
+
+.jt-report :is(.gc-card,.acq-section,.eq-section,.ic-section,.tc-section,.vat-section) {
+  color: var(--sheet-ink); background: var(--sheet-paper);
+  border: 0; border-top: 2px solid var(--sheet-ink); border-radius: 0;
+  padding: clamp(14px,2.5vw,28px); min-width: 0; max-width: 100%;
+}
+.jt-report :is(.gc-table,.cw-table) { overflow-x: auto; max-width: 100%; }
+.jt-report :is(.gc-table,.acq-section,.eq-section,.ic-section,.tc-section,.vat-section) table {
+  border-collapse: collapse; font-variant-numeric: tabular-nums;
+}
+.jt-report :is(.gc-card,.acq-section,.eq-section,.ic-section,.tc-section,.vat-section) > :is(h2,h3) {
+  font-size: clamp(19px,2.2vw,26px); line-height: 1.35; letter-spacing: -.035em;
+}
+.jt-report :is(.gc-grid,.acq-grid,.eq-grid,.ic-grid,.tc-grid,.vat-grid) > * { min-width: 0; }
+.jt-special-direct .jt-special-field { min-width: 0; }
+.jt-report :is(.jt-credit-table,.jt-special-direct,.cw-workspace) :is(button,input,select) { max-width: 100%; }
+.jt-report :is(section,div,article):is([data-testid$="-result"],[data-testid$="-results"]),
+.jt-report-shell__body > section:not([class]):has(> p) {
+  margin-block: 24px; padding: clamp(14px,2.5vw,28px);
+  border-block-start: 3px solid var(--sheet-ink); background: var(--sheet-paper);
+  min-width: 0; max-width: 100%; overflow-x: auto; font-variant-numeric: tabular-nums;
+}
+.jt-report-shell__body > section:not([class]):has(> p) > p {
+  margin: 0; padding-block: 9px; border-bottom: 1px solid var(--sheet-rule);
+  color: var(--sheet-ink); font-variant-numeric: tabular-nums; overflow-wrap: anywhere;
+}
+.jt-report :is(section,div,article):is([data-testid$="-result"],[data-testid$="-results"]) > :is(h2,h3) {
+  margin: 0 0 14px; font-size: clamp(20px,2.2vw,28px); letter-spacing: -.035em;
+}
+.jt-report .jt-report-shell__body > .jt-container > .jt-report-result__section {
+  max-width: 100%; margin-inline: 0;
+}
+.jt-report :is(button,a,input,select,textarea):focus-visible {
+  outline: 3px solid #966511; outline-offset: 2px;
+}
+.jt-legal { width: min(100%, 52rem); margin-inline: auto; line-height: 1.8; overflow-wrap: anywhere; }
+.jt-legal :is(h2,h3) { color: var(--sheet-ink); border-top: 1px solid var(--sheet-rule); padding-top: 1em; }
+@media (max-width: 640px) {
+  .jt-report .jt-report-result__grade { padding: 18px 14px; margin-bottom: 22px; }
+  .jt-report .jt-report-calc :is(th,td) { padding: 9px 8px; font-size: 14px; }
+  .jt-report .jt-report-result__grid { grid-template-columns: minmax(0, 1fr); }
+  .jt-report .jt-report-result__section[style*="32px 36px"] { padding: 18px 14px !important; }
+}
+@media print {
+   
+  .jt-renewal-skip { display: none !important; }
+  .jt-report .jt-report-result__grade { break-inside: avoid; }
+  .jt-report .jt-report-result__section { overflow: visible; }
+  .jt-report .jt-report-calc tr { break-inside: avoid; }
+}
+ 
+.jt-page-report:has(.jt-income-summary) {
+  --income-gutter: clamp(20px,5.56vw,112px);
+  --income-heading-size: clamp(26px,3vw,36px);
+}
+@media screen {
+  body:has(.jt-income-summary) { display: flex; flex-direction: column; min-height: 100svh; }
+   
+  body:has(.jt-income-summary) > #root { display: contents; }
+  .jt-app:has(.jt-income-summary) { flex: 1; }
+}
+.jt-main:has(.jt-income-summary) { padding-block: 0; }
+.jt-income-wrap, .jt-page-report:has(.jt-income-summary) .jt-footer__contents {
+  width: calc(100% - 2 * var(--income-gutter)); margin-inline: auto;
+}
+:is(.jt-income-summary,.jt-income-calculation,.jt-income-followup) {
+  min-height: 100svh; box-sizing: border-box; display: grid; align-items: center;
+  padding: clamp(102px,9vw,140px) 0 clamp(64px,6vw,96px);
+  overflow-wrap: anywhere;
+}
+.jt-income-summary, .jt-income-followup { background: var(--sheet-paper); }
+.jt-income-calculation { background: var(--sheet-wash); }
+.jt-income-cover, .jt-income-reading, .jt-income-support {
+  display: grid; grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 24px; align-items: start;
+}
+.jt-income-cover h1, .jt-income-wrap > h2, .jt-income-share dd { color: var(--sheet-ink); margin: 0; }
+.jt-income-cover h1 {
+  font: 730 clamp(32px,4.4vw,64px)/1.16 var(--font-sans-kr);
+  letter-spacing: -.045em; word-break: keep-all;
+}
+.jt-income-wrap > h2 {
+  font: 680 var(--income-heading-size)/1.25 var(--font-sans-kr);
+  letter-spacing: -.04em; margin-block: 0 clamp(16px,2vw,28px); scroll-margin-top: 100px;
+}
+.jt-report .jt-income-summary .jt-report-result__grade {
+  background: transparent !important; border: 0; padding: 0; margin-block: 18px;
+}
+.jt-income-summary .jt-report-result__grade-val { font-size: var(--income-heading-size); margin: 4px 0; }
+.jt-income-summary .jt-report-result__grade p { margin-block: 8px; }
+.jt-income-summary .jt-report-result__grade > div:last-child {
+  color: #614412 !important; background: transparent !important; border: 0 !important;
+  padding: 0 !important; font-size: 15px !important;
+}
+.jt-income-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.jt-income-share, .jt-income-stages { margin: 0; min-width: 0; }
+:is(.jt-income-share,.jt-income-stages) svg {
+  display: block; width: 100%; height: clamp(245px,42svh,430px); background: #e8ede6;
+}
+.jt-chart-label { font: 600 16px var(--font-sans-kr); fill: #284339; }
+.jt-chart-value { font: 720 28px var(--font-sans-kr); fill: #163e39; }
+.jt-income-share dl { display: flex; flex-wrap: wrap; gap: 14px 24px; margin: 12px 0 0; }
+.jt-income-share dl > div { display: flex; gap: 8px; align-items: baseline; }
+.jt-income-share dd { font-weight: 680; font-variant-numeric: tabular-nums; }
+.jt-income-share dt::after {
+  content: ""; display: inline-block; width: .7em; height: .7em; margin-inline-start: .5em; background: #245648;
+}
+.jt-income-share dl > div + div dt::after { background: #b67b40; }
+.jt-income-reading { align-items: start; }
+.jt-income-options { min-width: 0; }
+.jt-income-detail, .jt-income-options .jt-input-review {
+  margin: 0; padding: 0; background: transparent; border: 0; border-radius: 0;
+}
+.jt-income-detail summary, .jt-income-options .jt-input-review summary {
+  display: flex; align-items: baseline; gap: 8px; list-style: none;
+  padding: 9px 0; min-height: 44px; color: var(--sheet-ink);
+  font: 640 16px/1.5 var(--font-sans-kr); cursor: pointer;
+}
+.jt-income-options > details:first-child > summary { padding-top: 0; }
+.jt-income-options summary::-webkit-details-marker { display: none; }
+.jt-income-options summary::after {
+  content: ""; margin-inline-start: auto; flex: none;
+  width: 8px; height: 8px; border: solid var(--sheet-ink); border-width: 0 2px 2px 0;
+  transform: rotate(45deg); align-self: center;
+}
+.jt-income-options details[open] > summary::after { transform: rotate(225deg); }
+.jt-income-detail:not([open]) > :not(summary),
+.jt-income-options .jt-input-review:not([open]) > :not(summary) { display: none; }
+.jt-income-detail summary:focus-visible { outline: 3px solid #966511; outline-offset: 2px; }
+.jt-income-detail[open] { margin-bottom: 16px; }
+.jt-report .jt-income-calculation .jt-report-shell__privacy { margin-block: 16px 0; color: #324f47 !important; }
+.jt-income-options .jt-btn--ghost { margin-top: 8px; }
+.jt-income-wrap .jt-report-result__section { width: 100%; max-width: none; margin-inline: 0; }
+.jt-income-wrap :is(.jt-report-result__section,.jt-convert-banner) h3 {
+  font-size: 22px !important; line-height: 1.35;
+}
+.jt-report .jt-income-wrap :is(.jt-report-result__section h3,.jt-report-q__nav) { border-block: 0; }
+.jt-income-wrap .jt-convert-banner { margin-block: 20px !important; }
+.jt-income-support { align-items: start; }
+.jt-income-adviser { display: grid; gap: 8px; color: var(--sheet-ink); }
+.jt-income-adviser img {
+  display: block; width: 100%; height: clamp(245px,42svh,430px);
+  object-fit: cover; object-position: 50% 27%; background: var(--sheet-wash);
+}
+.jt-income-adviser span { font-size: 16px; font-weight: 650; }
+.jt-income-wrap div:has(> input[type="email"]:last-child):has(> input[type="tel"]) {
+  grid-template-columns: repeat(3,minmax(0,1fr)) !important;
+}
+.jt-income-wrap fieldset > div { grid-template-columns: repeat(2, minmax(0,1fr)) !important; }
+.jt-income-wrap .jt-consult-schedule > div:nth-child(2) {
+  display: flex !important; flex-direction: column; gap: 0 !important;
+}
+.jt-income-wrap .jt-consult-schedule > div:nth-child(2) > div {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 10px 24px;
+  border: 0 !important; border-top: 1px solid var(--sheet-rule) !important;
+  padding: 12px 0 !important; background: transparent !important;
+}
+.jt-income-wrap .jt-consult-schedule > div:nth-child(2) > div > div {
+  margin: 0 !important;
+}
+.jt-income-wrap .jt-consult-schedule > div:nth-child(2) > div > div:first-child {
+  min-width: 7em; color: var(--sheet-ink) !important; font: 650 16px/1.5 var(--font-sans-kr) !important;
+}
+.jt-page-report:has(.jt-income-summary) .jt-nav {
+  padding-inline: var(--income-gutter);
+}
+.jt-page-report:has(.jt-income-summary) :is(.jt-footer__grid,.jt-footer__bar) {
+  width: calc(100% - 2 * var(--income-gutter)); max-width: none;
+  margin-inline: auto; padding-inline: 0;
+}
+.jt-page-report:has(.jt-income-summary) .jt-menu-panel[aria-hidden="true"] {
+  visibility: hidden;
+}
+.jt-page-report:has(.jt-income-summary) .jt-btn {
+  min-height: 46px; padding: 8px 18px !important; font-size: 15px !important; line-height: 1.4;
+  border-radius: 6px !important; background: var(--brand) !important; color: white !important;
+  border: 1px solid var(--brand) !important;
+}
+.jt-page-report:has(.jt-income-summary) :is(.jt-btn--ghost,.jt-btn--outline,.jt-btn--outlineOnDark) {
+  background: #fff !important; color: var(--brand) !important;
+}
+@media(max-width: 640px) {
+
+  .jt-income-wrap fieldset > div,
+  .jt-income-wrap div:has(> input[type="email"]:last-child):has(> input[type="tel"]) { grid-template-columns: 1fr !important; }
+  .jt-income-actions > button { width: 100%; }
+}
+ 
+.jt-page-report:has(.jt-income-summary) .jt-mcta {
+  inset: auto 0 0; width: 100%; max-width: none; margin: 0; border-radius: 0;
+  padding: 8px var(--income-gutter) calc(8px + env(safe-area-inset-bottom,0px));
+  background: #fffefa !important; border: 0; border-top: 1px solid var(--sheet-rule);
+}
+.jt-page-report:has(.jt-income-summary) .jt-mcta__btn {
+  min-height: 46px; border-radius: 6px; font-size: 15px;
+}
+.jt-page-report:has(.jt-income-summary) .jt-mcta__btn--primary {
+  border: 1px solid var(--brand); background: var(--brand) !important;
+}
+@media (min-width: 641px) and (max-width: 1024px) {
+  .jt-page-report:has(.jt-income-summary) .jt-nav__book { display: inline-flex; }
+}
+
+
+.jt-page-report:has(.jt-income-summary) .jt-nav { position: fixed; inset: 0 0 auto; }
+.jt-page-report:has(.jt-income-summary) .jt-footer {
+  box-sizing: border-box; min-height: 100svh; display: grid; align-items: center; padding-block: 72px;
+}
+.jt-page-report:has(.jt-income-summary) .jt-footer :is(.jt-footer__grid,.jt-footer__bar) {
+  width: 100%; max-width: none; margin-inline: auto; padding-inline: 0;
+}
+@media (min-width: 641px) and (max-width: 1024px) and (orientation: portrait) {
+  .jt-income-reading { grid-template-columns: minmax(0,1fr); row-gap: 28px; }
+  .jt-income-stages svg { height: clamp(210px,24svh,288px); }
+}
+@media (max-width: 640px) {
+  :is(.jt-income-summary,.jt-income-calculation,.jt-income-followup) {
+    padding-top: 86px; padding-bottom: calc(72px + env(safe-area-inset-bottom,0px));
+  }
+  .jt-income-cover,.jt-income-reading,.jt-income-support { grid-template-columns: 1fr; gap: 16px; }
+  :is(.jt-income-share,.jt-income-stages) svg,.jt-income-adviser img { height: clamp(146px,22svh,215px); }
+  .jt-income-cover h1 { font-size: clamp(28px,7.4vw,38px); }
+  .jt-income-share dl { gap: 8px 16px; margin-top: 8px; }
+  .jt-income-actions > button { width: auto; flex: 1 1 auto; }
+  .jt-income-followup .jt-report-q__nav { padding-top: 0; }
+}
+@media print {
+  .jt-page-report:has(.jt-income-summary) :is(.jt-mcta,.jt-income-actions,.jt-income-followup) { display: none !important; }
+  .jt-income-summary, .jt-income-calculation { min-height: 0; display: block; padding-block: 12px; }
+  .jt-income-cover, .jt-income-reading { display: block; }
+  .jt-income-wrap { width: 100%; }
+  :is(.jt-income-share,.jt-income-stages) svg { height: 120px; }
+}
+
+ 
+@page vat-calculation { size: A4; margin: 14mm; }
+@media print {
+  html:has(.jt-app .jt-report-result__grade):has(.jt-app .jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]), body:has(.jt-app .jt-report-result__grade):has(.jt-app .jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]), body:has(.jt-app .jt-report-result__grade):has(.jt-app .jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) > #root {
+    min-height: 0 !important; height: auto !important; padding: 0 !important;
+    margin: 0; background: #fff !important;
+  }
+  body:has(.jt-app .jt-report-result__grade):has(.jt-app .jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) { page: vat-calculation; display: block !important; }
+  .jt-app:has(.jt-report-result__grade):has(.jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) {
+    page: vat-calculation; display: block !important; min-height: 0 !important;
+    height: auto !important; margin: 0 !important; padding: 0 !important; background: #fff !important;
+  }
+  .jt-app:has(.jt-report-result__grade):has(.jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) .jt-main, .jt-app:has(.jt-report-result__grade):has(.jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) .jt-container, .jt-app:has(.jt-report-result__grade):has(.jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) .jt-report-shell {
+    display: block !important; min-height: 0 !important; height: auto !important;
+    width: auto !important; max-width: none !important; padding: 0 !important; margin: 0 !important;
+    border: 0; border-radius: 0; box-shadow: none; overflow: visible !important; background: #fff !important;
+  }
+  .jt-app:has(.jt-report-result__grade):has(.jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) .jt-nav {
+    display: block !important; position: static !important; transform: none !important;
+    min-height: 0 !important; height: auto !important; width: auto !important;
+    padding: 0 0 5mm !important; margin: 0 0 5mm !important;
+    border: 0; border-bottom: 1px solid var(--sheet-rule); box-shadow: none; background: #fff !important;
+  }
+  .jt-app:has(.jt-report-result__grade):has(.jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) .jt-nav > :not(.jt-nav__brand) { display: none !important; }
+  .jt-app:has(.jt-report-result__grade):has(.jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) .jt-nav__brand { display: inline-flex !important; position: static; color: var(--sheet-ink) !important; }
+  .jt-app:has(.jt-report-result__grade):has(.jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) .jt-nav__brand img { height: 26px !important; width: auto; filter: none !important; }
+  .jt-app:has(.jt-report-result__grade):has(.jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) :is(.jt-report-shell__head,.jt-report-shell__bar,.jt-report-q__nav,.jt-consult-schedule),
+  .jt-app:has(.jt-report-result__grade):has(.jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) .jt-report-shell__body > .jt-convert-banner,
+  .jt-app:has(.jt-report-result__grade):has(.jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) .jt-report-shell__body > section:has(input[type="tel"]),
+  .jt-app:has(.jt-report-result__grade):has(.jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) .jt-report-shell__body > div:has(input[type="email"]),
+  .jt-app:has(.jt-report-result__grade):has(.jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) .jt-report-shell :is(button,input,select,textarea) { display: none !important; }
+  .jt-app:has(.jt-report-result__grade):has(.jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) .jt-report-shell__title { margin: 0 0 5mm; }
+  .jt-app:has(.jt-report-result__grade):has(.jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) .jt-report-shell__title h1 { font-size: 22pt; margin: 0 0 3mm; }
+  .jt-app:has(.jt-report-result__grade):has(.jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) .jt-input-review { padding: 4mm; margin: 0 0 5mm; }
+  .jt-app:has(.jt-report-result__grade):has(.jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) .jt-input-review li { padding: 2mm 0; break-inside: avoid; }
+  .jt-app:has(.jt-report-result__grade):has(.jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) .jt-report-result__section { padding: 4mm 0; margin-block: 4mm; overflow: visible !important; }
+  .jt-app:has(.jt-report-result__grade):has(.jt-input-review button[aria-label="입력 수정: 어떤 부가가치세 사업자인가요?"]) .jt-report-calc tr { break-inside: avoid; }
+}

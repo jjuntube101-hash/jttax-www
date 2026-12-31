@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title>부담부증여 계산기 — 채무비율별 세금 시뮬레이션 | 제이티 세무법인</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="전세보증금·대출이 있는 부동산을 증여할 때, 그 채무를 함께 넘기면 증여세·양도세·취득세 부담이 어떻게 달라지는지 살펴봅니다. 실제 채무 금액 범위 안에서 절세 여력을 계산하고 실행 조건은 상담에서 확인하세요.">
+  <meta name="keywords" content="부담부증여 계산기, 전세 끼고 증여 세금, 대출 증여 양도세, 부담부증여 시뮬레이션">
+  <link rel="canonical" href="https://www.jttax.co.kr/calculators/burdened-gift-simulator.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="부담부증여 계산기 — 채무비율별 세금 시뮬레이션 | 제이티 세무법인">
+  <meta property="og:description" content="전세보증금·대출이 있는 부동산을 증여할 때, 그 채무를 함께 넘기면 증여세·양도세·취득세 부담이 어떻게 달라지는지 살펴봅니다. 실제 채무 금액 범위 안에서 절세 여력을 계산하고 실행 조건은 상담에서 확인하세요.">
+  <meta property="og:url" content="https://www.jttax.co.kr/calculators/burdened-gift-simulator.html">
+  <meta property="og:image" content="https://www.jttax.co.kr/project/assets/og-image.png?v=2">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="부담부증여 계산기 — 채무비율별 세금 시뮬레이션 | 제이티 세무법인">
+  <meta name="twitter:description" content="전세보증금·대출이 있는 부동산을 증여할 때, 그 채무를 함께 넘기면 증여세·양도세·취득세 부담이 어떻게 달라지는지 살펴봅니다. 실제 채무 금액 범위 안에서 절세 여력을 계산하고 실행 조건은 상담에서 확인하세요.">
+  <meta name="twitter:image" content="https://www.jttax.co.kr/project/assets/og-image.png?v=2">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="192x192" href="/project/assets/icon192.png?v=21">
+  <link rel="icon" type="image/png" sizes="512x512" href="/project/assets/icon512.png?v=21">
+  <link rel="icon" type="image/png" sizes="32x32" href="/project/assets/favicon32.png?v=21">
+  <link rel="icon" type="image/png" sizes="16x16" href="/project/assets/favicon16.png?v=21">
+  <link rel="apple-touch-icon" sizes="180x180" href="/project/assets/appletouchicon.png?v=21">
+  <link rel="stylesheet" href="/project/src/styles.css?v=34">
+  <!-- Google Analytics 4 (GA4) + 상담 CTA 통일 계측(cta_click) -->
+  <script>
+    // 운영 도메인 외 로컬·미리보기는 수집하지 않는다. 기존 방문자 수집 거부도 유지한다.
+    if (window.location.hostname !== 'www.jttax.co.kr' && window.location.hostname !== 'jttax.co.kr') {
+      window['ga-disable-G-ETRXTFKLFE'] = true;
+    }
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ETRXTFKLFE"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-ETRXTFKLFE', { anonymize_ip: true });
+    window.gtag = gtag;
+    // 상담 CTA 표준 이벤트 — gtag 미로드 환경에서도 에러 없이 무시
+    window.jtTrackCta = function (channel, location, extra) {
+      try {
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'cta_click', Object.assign({ channel: channel, location: location }, extra || {}));
+        }
+      } catch (_e) {}
+    };
+  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"부담부증여 계산기","url":"https://www.jttax.co.kr/calculators/burdened-gift-simulator.html","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"provider":{"@type":"Organization","@id":"https://www.jttax.co.kr/#organization","name":"제이티 세무법인","url":"https://www.jttax.co.kr"},"description":"전세보증금·대출이 있는 부동산을 증여할 때, 그 채무를 함께 넘기면 증여세·양도세·취득세 부담이 어떻게 달라지는지 살펴봅니다. 실제 채무 금액 범위 안에서 절세 여력을 계산하고 실행 조건은 상담에서 확인하세요.","image":"https://www.jttax.co.kr/project/assets/og-image.png?v=2"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"계산기에서 세금이 가장 적은 채무 금액을 알려주나요?","acceptedAnswer":{"@type":"Answer","text":"화면에서는 입력한 채무 범위 안의 절세 여력과, 채무를 넘기지 않을 때·모두 넘길 때의 세부담을 확인할 수 있습니다. 실제 적용할 채무 금액과 실행 방법은 자료를 확인한 뒤 상담에서 검토합니다."}},{"@type":"Question","name":"대출이 많을수록 항상 유리한가요?","acceptedAnswer":{"@type":"Answer","text":"그렇지 않습니다. 채무에 따른 양도세와 취득세 등을 함께 보아야 하며, 채무가 실제로 인정되는지도 확인해야 합니다."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.jttax.co.kr/"},{"@type":"ListItem","position":2,"name":"세금 계산기","item":"https://www.jttax.co.kr/calculators/"},{"@type":"ListItem","position":3,"name":"부담부증여 계산기","item":"https://www.jttax.co.kr/calculators/burdened-gift-simulator.html"}]}</script>
+  <style>
+    .jt-cc-wrap{max-width:760px;margin:0 auto;padding:40px 24px 80px;color:#0B0B0F;}
+    .jt-cc-crumb{font-size:13px;color:#888;margin-bottom:20px;}
+    .jt-cc-crumb a{color:#888;text-decoration:none;}
+    .jt-cc-wrap h1{font-size:30px;letter-spacing:-0.02em;margin:0 0 12px;}
+    .jt-cc-lede{font-size:18px;color:#5a5a5a;line-height:1.65;margin:0 0 28px;}
+    .jt-cc-cta{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 8px;}
+    .jt-cc-note{font-size:13px;color:#888;margin:10px 0 40px;}
+    .jt-cc-sec{margin:40px 0;}
+    .jt-cc-sec h2{font-size:21px;letter-spacing:-0.01em;margin:0 0 16px;padding-bottom:8px;border-bottom:1px solid rgba(0,0,0,.08);}
+    .jt-cc-wrap ul{padding-left:20px;line-height:1.85;color:#333;}
+    .jt-cc-grid{display:grid;gap:14px;}
+    .jt-cc-card{border:1px solid rgba(0,0,0,.1);border-radius:10px;padding:16px 18px;background:#FAFAF8;}
+    .jt-cc-card h3{margin:0 0 6px;font-size:16px;}
+    .jt-cc-card p{margin:0;font-size:14px;color:#555;line-height:1.6;}
+    .jt-cc-faq{padding:16px 0;border-bottom:1px solid rgba(0,0,0,.06);}
+    .jt-cc-faq h3{margin:0 0 8px;font-size:16px;}
+    .jt-cc-faq p{margin:0;font-size:15px;color:#444;line-height:1.7;}
+    .jt-cc-links{list-style:none;padding:0;}
+    .jt-cc-links a{color:#1a1a1a;text-decoration:none;border-bottom:1px solid rgba(0,0,0,.15);}
+    .jt-cc-chips{display:flex;gap:8px;flex-wrap:wrap;}
+    .jt-cc-chip{font-size:13px;border:1px solid rgba(0,0,0,.15);border-radius:999px;padding:7px 13px;text-decoration:none;color:#333;background:#fff;}
+    .jt-cc-disc{margin-top:48px;padding:24px;border:1px solid rgba(0,0,0,.1);background:#FAFAF8;border-radius:10px;}
+    .jt-cc-disc .l{font-family:ui-monospace,monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#999;}
+    .jt-cc-disc p{font-size:13px;color:#5a5a5a;margin:8px 0 0;line-height:1.7;}
+  </style>
+<link rel="stylesheet" href="/project/src/renewal.css?v=8">
+<link rel="stylesheet" href="/project/src/renewal-pages.css?v=7">
+<link rel="stylesheet" href="/project/src/renewal-flow.css?v=7">
+<link rel="stylesheet" href="/project/src/renewal-motion.css?v=7">
+<link rel="stylesheet" href="/project/src/renewal-static.css?v=8">
+<link rel="stylesheet" href="/project/src/renewal-journeys.css?v=1">
+</head>
+<body class="jt-renewal-static">
+  <header class="jt-renewal-header"><a class="jt-renewal-skip" href="#content">본문으로 바로가기</a><a class="jt-renewal-brand" href="/#/" aria-label="제이티 세무법인 홈"><img src="/project/assets/logo_symbol.png" width="46" height="32" alt=""><span>제이티 세무법인</span></a><nav class="jt-renewal-desktop" aria-label="주 메뉴"><a href="/about/">제이티 소개</a><span class="jt-renewal-services"><a href="/services/">업무분야</a><span><a href="/desk/">법무사·중개사 협업 문의</a></span></span><a href="/calculators/">세금 계산기</a><a href="/insights/">세금 가이드</a><a href="/note/">제이티 노트</a><a href="/property-values/">공시가격·기준시가</a><a href="/#/contact">상담 안내</a></nav><a class="jt-renewal-book" href="/#/booking" onclick="jtTrackCta('booking','nav')">상담 신청</a><details class="jt-renewal-menu"><summary aria-label="주 메뉴 열기">메뉴</summary><nav aria-label="모바일 주 메뉴"><a href="/about/">제이티 소개</a><a href="/services/">업무분야</a><a href="/desk/">법무사·중개사 협업 문의</a><a href="/calculators/">세금 계산기</a><a href="/insights/">세금 가이드</a><a href="/note/">제이티 노트</a><a href="/property-values/">공시가격·기준시가</a><a href="/#/contact">상담 안내</a><a href="/#/booking">상담 신청</a></nav></details></header>
+
+  <main class="jt-cc-wrap">
+    <nav class="jt-cc-crumb"><a href="/">홈</a> › <a href="/calculators/">세금 계산기</a> › 부담부증여 계산기</nav>
+    <h1>부담부증여 계산기</h1>
+    <p class="jt-cc-lede">채무를 함께 넘길 때 세금 구성이 어떻게 달라지는지 살펴보세요. 실제로 인수하는 채무와 상환 능력을 확인해야 부담부증여를 검토할 수 있습니다.</p>
+
+    <div class="jt-cc-cta">
+      <a href="/#/report/burden" class="jt-btn jt-btn--primary">지금 계산하기 →</a>
+      <a href="/#/booking" class="jt-btn jt-btn--outline" onclick="jtTrackCta('booking','calc_top')">세무사 상담</a>
+    </div>
+    <p class="jt-cc-note">로그인 없이 이용할 수 있습니다. 계산 화면에서 내 조건에 맞는 항목을 선택하세요.</p>
+
+    <section id="input-guide" aria-labelledby="guide-heading" style="margin:24px 0;line-height:1.7"><h2 id="guide-heading" style="font-size:19px;margin:0 0 8px">전세보증금이나 대출을 함께 넘기면 어떨까요?</h2><p><strong>준비할 자료:</strong> 부동산 시세, 취득가액·취득일, 실제로 넘길 보증금이나 대출 잔액</p><p>채무를 승계하는 금액에 따라 증여세·양도세·취득세가 어떻게 달라지는지 봅니다.</p></section>
+
+    <section class="jt-cc-sec">
+      <h2>이 계산기로 알 수 있는 것</h2>
+      <ul>
+      <li>실제 채무 금액 범위 안에서 총세부담 변화와 절세 여력 확인</li>
+      <li>증여세·채무 인수분 양도세·취득세를 함께 고려한 시뮬레이션</li>
+      <li>실제 실행 전에 검토할 채무 인정·변제 능력 증명 문제 안내</li>
+      </ul>
+    </section>
+
+    <section class="jt-cc-sec">
+      <h2>이런 분께 필요합니다</h2>
+      <ul>
+      <li>전세보증금이나 대출이 있는 부동산의 증여를 검토하는 분</li>
+      <li>단순증여와 부담부증여의 세금 차이를 살펴보는 분</li>
+      </ul>
+    </section>
+
+    <section class="jt-cc-sec">
+      <h2>부담부증여, 이렇게 계산됩니다</h2>
+      <ul>
+      <li>① 부동산 시세와 종류, 증여하는 분의 취득가액·취득일을 입력합니다.</li>
+      <li>② 딸린 채무(전세보증금·대출) 금액과 받는 분의 변제 능력 증명 여부, 증여하는 분 세대의 주택 수를 입력합니다.</li>
+      <li>③ 입력한 채무 범위 안의 계산에서 나타난 절세 여력을 확인하고 실제 실행 조건을 상담합니다.</li>
+      </ul>
+    </section>
+
+    <section class="jt-cc-sec">
+      <h2>꼭 알아야 할 핵심</h2>
+      <div class="jt-cc-grid">
+      <div class="jt-cc-card"><h3>채무를 함께 넘기는 증여</h3><p>전세보증금·대출 등 실제 인수하는 채무가 있으면 단순증여와 세금 구성이 달라질 수 있습니다.</p></div>
+      <div class="jt-cc-card"><h3>이론상 계산과 실제 실행</h3><p>화면의 절세 여력은 시뮬레이션 결과입니다. 안전하게 실행할 수 있는 채무비율이나 세금 절감을 보장하지 않습니다.</p></div>
+      </div>
+    </section>
+
+    <section class="jt-cc-sec">
+      <h2>자주 묻는 질문</h2>
+      <div class="jt-cc-faq"><h3>계산기에서 세금이 가장 적은 채무 금액을 알려주나요?</h3><p>화면에서는 입력한 채무 범위 안의 절세 여력과, 채무를 넘기지 않을 때·모두 넘길 때의 세부담을 확인할 수 있습니다. 실제 적용할 채무 금액과 실행 방법은 자료를 확인한 뒤 상담에서 검토합니다.</p></div>
+      <div class="jt-cc-faq"><h3>대출이 많을수록 항상 유리한가요?</h3><p>그렇지 않습니다. 채무에 따른 양도세와 취득세 등을 함께 보아야 하며, 채무가 실제로 인정되는지도 확인해야 합니다.</p></div>
+    </section>
+
+    <div class="jt-cc-cta" style="margin-top:8px;">
+      <a href="/#/report/burden" class="jt-btn jt-btn--primary">부담부증여 계산기로 계산하기 →</a>
+    </div>
+
+
+
+
+
+    <section class="jt-cc-sec">
+      <h2>다른 세금 계산기</h2>
+      <div class="jt-cc-chips">
+        <a class="jt-cc-chip" href="/calculators/gift-tax.html">증여세 계산기</a>
+        <a class="jt-cc-chip" href="/calculators/capital-gains-tax.html">양도소득세 계산기</a>
+        <a class="jt-cc-chip" href="/calculators/acquisition-tax.html">취득세 계산기</a>
+        <a class="jt-cc-chip" href="/calculators/disposal-comparison.html">증여·매매·상속 세금 비교 계산기</a>
+      </div>
+    </section>
+
+    <div class="jt-cc-disc">
+      <div class="l">안내</div>
+      <p>본 페이지와 계산기는 일반적인 정보 제공을 위한 참고 자료이며, 특정 사안에 대한 확정적 세무 자문이 아닙니다. 세법은 개별 사실관계에 따라 결과가 달라지므로, 정확한 판단은 담당 세무사와의 상담을 통해 진행하시기 바랍니다. 세율·공제 등은 현행 시행 법령 기준입니다.</p>
+    </div>
+
+    <div class="jt-cc-cta" style="margin-top:24px;">
+      <a href="/#/booking" class="jt-btn jt-btn--primary" onclick="jtTrackCta('booking','calc_bottom')">상담 예약 →</a>
+      <a href="https://pf.kakao.com/_CcxlJG" class="jt-btn jt-btn--outline" target="_blank" rel="noopener" onclick="jtTrackCta('kakao','calc_bottom')">카톡 상담</a>
+    </div>
+  </main>
+
+  <footer class="jt-renewal-footer">
+    <!-- jt-shell v1 -->
+    <div>제이티 세무법인 · 광고책임세무사 이현준 대표세무사</div>
+    <div>© 2026 JT TAX CORP. — www.jttax.co.kr</div>
+  <nav class="jt-renewal-footer-links" aria-label="이용 안내"><a href="/about/">제이티 소개</a><a href="/services/">업무분야</a><a href="/desk/">법무사·중개사 협업 문의</a><a href="/calculators/">세금 계산기</a><a href="/insights/">세금 가이드</a><a href="/note/">제이티 노트</a><a href="/property-values/">공시가격·기준시가</a><a href="/#/contact">상담 안내</a><a href="/#/privacy">개인정보처리방침</a><a href="/#/terms">이용약관</a></nav></footer>
+<script src="/project/src/renewal-static.js?v=1" defer></script>
+<nav class="jt-renewal-mobile-cta" aria-label="빠른 상담"><a href="tel:02-554-6405" onclick="jtTrackCta('call','sticky')">전화</a><a href="https://pf.kakao.com/_CcxlJG" target="_blank" rel="noopener" onclick="jtTrackCta('kakao','sticky')">카카오톡</a><a href="/#/booking" onclick="jtTrackCta('booking','sticky')">상담 신청 →</a></nav>
+</body>
+</html>
